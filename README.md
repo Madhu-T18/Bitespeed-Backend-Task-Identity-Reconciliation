@@ -194,13 +194,12 @@ POST /identify
 The application can be deployed using:
 
 * Render
-* Railway
-* Fly.io
+
 
 Example deployed endpoint:
 
 ```
-https://your-api-url/identify
+https://bitespeed-backend-task-identity-sr3l.onrender.com
 ```
 
 ---
